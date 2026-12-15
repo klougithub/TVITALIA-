@@ -122,11 +122,7 @@ https://hls-live-tv2000.akamaized.net/hls/live/2028510/tv2000/master.m3u8
 
 #EXTINF:-1 tvg-id="LA7 Cinema.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/LA7Cinema.png"tvg-chno="29"group-title="Altro":http-user-agent="HbbTV/1.6.1",LA7 Cinema
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=a2b202e78a244da6876d5adbcf5d6a75:88c5efd5d7e49194cd780e773318f69d
-https://d15umi5iaezxgx.cloudfront.net/LA7D/DRM/DASH/Live.mpd
+https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7D/DASH/Live.mpd
 
 #EXTINF:-1 tvg-id="LA5.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/la5.png"tvg-chno="30"group-title="Mediaset":http-user-agent="HbbTV/1.6.1",La 5
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
@@ -173,9 +169,7 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-kb/kb-clr.isml/manifest.mpd
 
 #EXTINF:-1 tvg-id="K2.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/k2.png"tvg-chno="41"group-title="Discovery":http-user-agent="HbbTV/1.6.1",K2
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AQC6XSmjcoRe8iYEn2hOxQ","k":"yw46wlWbRTfP_NEwZE5SFw"},{"kty":"oct","kid":"AQENuxWvlaFwhtHCHVFY3w","k":"OhZ9feY2Hu_nXW1OygOqKg"},{"kty":"oct","kid":"AQLsBBfgFZ1FE5SCi2CLKA","k":"7tcJwS2SAgCdxtEFyVeggA"},{"kty":"oct","kid":"AQN4enM5g7MeGKq6krcUFQ","k":"AAAAAAAAAAAAAAAAAAAAAA"},{"kty":"oct","kid":"AQRyEFpSRLpLVBs7Q4Vb-w","k":"AAAAAAAAAAAAAAAAAAAAAA"},{"kty":"oct","kid":"AQVjUf-6ej5ynBIcf2KFCQ","k":"AAAAAAAAAAAAAAAAAAAAAA"}],"type":"temporary"}
-https://alwaysdata-api.zappr.stream/k2.mpd
+https://www.discoveryplus.com/channel/watch/0056c9f0-e41e-5adc-80c0-dba41beaa77b/95e29bf3-0593-5589-bf63-133456ed024c?lfe=true&referringSite=dotcom
 
 #EXTINF:-1 tvg-id="RaiGulp.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/raigulp.png"tvg-chno="42"group-title="Rai":http-user-agent="HbbTV/1.6.1",Rai Gulp
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
@@ -187,9 +181,7 @@ https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746899&output=7
 
 #EXTINF:-1 tvg-id="Frisbee.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/frisbee.png"tvg-chno="44"group-title="Discovery":http-user-agent="HbbTV/1.6.1",Frisbee
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key={"keys":[{"kty":"oct","kid":"AQAMVWEU7UcsSv_JHK8brA","k":"drHCQ7VPSJE5cKkisXwsfg"},{"kty":"oct","kid":"AQGFkO6HGNUmw9qW8iIW_A","k":"sM3ayIEFjZzF4FfbrH7YJg"},{"kty":"oct","kid":"AQIlmxEJE13ElhlIVzgM-A","k":"DuyZ3rWdxpkcbHzqTEGmSg"},{"kty":"oct","kid":"AQOJKgeBsipyucUCHO53iA","k":"AAAAAAAAAAAAAAAAAAAAAA"},{"kty":"oct","kid":"AQTcypJ0L9K8vbbQua-hmQ","k":"AAAAAAAAAAAAAAAAAAAAAA"},{"kty":"oct","kid":"AQVRTwR-ANNnB_hXM0Z1QA","k":"AAAAAAAAAAAAAAAAAAAAAA"}],"type":"temporary"}
-https://alwaysdata-api.zappr.stream/frisbee.mpd
+https://www.discoveryplus.com/channel/watch/0056c9f0-e41e-5adc-80c0-dba41beaa77b/95e29bf3-0593-5589-bf63-133456ed024c?lfe=true&referringSite=dotcom
 
 #EXTINF:-1 tvg-id="Cartoonito.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/cartoonito.png"tvg-chno="46"group-title="Mediaset":http-user-agent="HbbTV/1.6.1",Cartoonito
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
@@ -319,11 +311,7 @@ https://live03-col.msf.cdn.mediaset.net/live/ch-i1/i1-clr.isml/manifest.mpd
 
 #EXTINF:-1 tvg-id="LA7.HD.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/la7.png"tvg-chno="107"group-title="Backup":http-user-agent="HbbTV/1.6.1",LA7
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=db057321c9224c25a7ccd75d911dd1fc:005b948eb397a581d10ff8bb60d19c93
-https://d15umi5iaezxgx.cloudfront.net/LA7/DRM/DASH/Live.mpd
+https://d15umi5iaezxgx.cloudfront.net/HBBTV/LA7/DASH/Live.mpd
 
 #EXTINF:-1 tvg-id="RadioKissKiss.it"tvg-logo="https://raw.githubusercontent.com/klougithub/TVITALIA-/refs/heads/main/TVL/radiokisskisstv.png"tvg-chno="158"group-title="Radio":http-user-agent="HbbTV/1.6.1",RADIO KISS KISS TV
 #EXTVLCOPT:http-user-agent=HbbTV/1.6.1
